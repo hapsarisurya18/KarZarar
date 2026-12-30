@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="G32.BLL/G32.BLL.csproj" />
+  <Project Path="G32.DAL/G32.DAL.csproj" />
+  <Project Path="G32.Entities/G32.Entities.csproj" />
+  <Project Path="G32.UI/G32.UI.csproj" />
+</Solution>

@@ -1,0 +1,9 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Yerel gizli ayarlar
+config.local.json
+**/config.local.json

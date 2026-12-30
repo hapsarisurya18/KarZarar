@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\G32.BLL\G32.BLL.csproj" />
+    <ProjectReference Include="..\G32.DAL\G32.DAL.csproj" />
+    <ProjectReference Include="..\G32.Entities\G32.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

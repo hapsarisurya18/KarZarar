@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\G32.DAL\G32.DAL.csproj" />
+    <ProjectReference Include="..\G32.Entities\G32.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

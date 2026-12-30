@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "MySql": "Server=localhost;Port=3306;Database=g32_karzarar;Uid=REPLACE_ME;Pwd=REPLACE_ME;"
+  }
+}
