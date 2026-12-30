@@ -6,7 +6,8 @@
 - Hapsari Surya Putri (G32)
 
 ## Bağlantılar
-- GitHub Projects: [Pano Bağlantısını Buraya Ekleyin]
+- GitHub Repository: [https://github.com/hapsarisurya18/KarZarar.git]
+- GitHub Projects Panosu: [https://github.com/users/hapsarisurya18/projects/2]
 
 ## Teknolojiler ve Bağımlılıklar
 - .NET: .NET 10.0 (Windows Forms)
